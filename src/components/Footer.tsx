@@ -1,12 +1,17 @@
 import { Linkedin, Dribbble } from "lucide-react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { ContraStar } from "./ContraStar";
 const Footer = () => {
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({
         behavior: "smooth"
       });
+    } else if (pathname !== "/") {
+      navigate(`/#${id}`);
     }
   };
   return <footer className="glass border-t border-foreground/10 py-8 px-6">
@@ -17,6 +22,7 @@ const Footer = () => {
             {["Skills", "Projects", "Case Studies", "About", "Contact"].map(item => <button key={item} onClick={() => scrollToSection(item === "Case Studies" ? "case-studies" : item.toLowerCase())} className="text-foreground/70 hover:text-foreground transition-colors font-medium">
                 {item}
               </button>)}
+            <a href="/framer-websites" className="text-foreground/70 hover:text-foreground transition-colors font-medium">Framer Websites</a>
           </div>
 
           {/* Copyright */}

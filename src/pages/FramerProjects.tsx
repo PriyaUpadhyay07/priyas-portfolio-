@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import homeFrontPreview from "@/assets/home-front-preview.jpg";
+import saasDesignPreview from "@/assets/saas-design-preview.jpg";
+import taffyDigitalMarketingPreview from "@/assets/taffy-digital-marketing-preview.jpg";
 
 type FramerProjectEntry = {
   title: string;
@@ -21,12 +23,18 @@ const framerProjects: FramerProjectEntry[] = [
     image: homeFrontPreview,
   },
   {
-    title: "Upcoming Project",
-    description: "Project details will be added when shared.",
+    title: "SaaS Design",
+    description:
+      "A shared-workspace website for modern teams, bringing project requests, plans, conversations, and progress into one clear view.",
+    link: "https://saaswebdesign34.framer.website/",
+    image: saasDesignPreview,
   },
   {
-    title: "Upcoming Project",
-    description: "Project details will be added when shared.",
+    title: "Taffy — Digital Marketing",
+    description:
+      "A digital marketing agency website presenting social growth, short-form content, SEO, paid media, creative work, and campaign results.",
+    link: "https://digitalmarketingpriya.framer.website/",
+    image: taffyDigitalMarketingPreview,
   },
 ];
 

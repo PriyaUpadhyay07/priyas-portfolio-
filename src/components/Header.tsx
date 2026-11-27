@@ -128,6 +128,9 @@ const Header = () => {
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className="md:hidden text-foreground"
+            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -135,7 +138,7 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 glass rounded-lg p-4">
+          <div id="mobile-navigation" className="md:hidden mt-4 glass rounded-lg p-4">
             <div className="flex flex-col gap-4">
               {navItems.map((item) => item === "Projects" ? (
                 <div key={item} className="space-y-2">
