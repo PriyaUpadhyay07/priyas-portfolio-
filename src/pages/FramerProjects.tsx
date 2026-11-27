@@ -30,7 +30,7 @@ const framerProjects: FramerProjectEntry[] = [
     image: saasDesignPreview,
   },
   {
-    title: "Taffy — Digital Marketing",
+    title: "Mally- Digital Marketing",
     description:
       "A digital marketing agency website presenting social growth, short-form content, SEO, paid media, creative work, and campaign results.",
     link: "https://digitalmarketingpriya.framer.website/",
